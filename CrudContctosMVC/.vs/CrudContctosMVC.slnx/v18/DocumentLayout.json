@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\controllers\\contactoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\controllers\\contactoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\contactos\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\contactos\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\contactos\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\contactos\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\contactos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\contactos\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\contactos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\contactos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\models\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\models\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|c:\\users\\ximena.zepeda\\onedrive - dataware soluciones s.a. de c.v\\escritorio\\crudcontactosmvc\\crudcontctosmvc\\crudcontctosmvc\\views\\contactos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21CA3344-8409-1A12-CC54-0B3877530908}|CrudContctosMVC\\CrudContctosMVC.csproj|solutionrelative:crudcontctosmvc\\views\\contactos\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 153,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T22:40:25.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T22:40:12.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Contactos\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Eliminar.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Contactos\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T18:31:05.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Contactos\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Detalle.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Contactos\\Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T17:39:30.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Editar.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Contactos\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Editar.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Contactos\\Editar.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T16:38:33.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Crear.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Contactos\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Crear.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Contactos\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T15:33:18.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Views\\Contactos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Views\\Contactos\\Index.cshtml",
+              "RelativeToolTip": "CrudContctosMVC\\Views\\Contactos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T22:44:43.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactosController.cs",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Controllers\\ContactosController.cs",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Controllers\\ContactosController.cs",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Controllers\\ContactosController.cs",
+              "RelativeToolTip": "CrudContctosMVC\\Controllers\\ContactosController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAIwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:25:55.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contacto.cs",
+              "DocumentMoniker": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Models\\Contacto.cs",
+              "RelativeDocumentMoniker": "CrudContctosMVC\\Models\\Contacto.cs",
+              "ToolTip": "C:\\Users\\ximena.zepeda\\OneDrive - DATAWARE SOLUCIONES S.A. DE C.V\\Escritorio\\CrudContactosMVC\\CrudContctosMVC\\CrudContctosMVC\\Models\\Contacto.cs",
+              "RelativeToolTip": "CrudContctosMVC\\Models\\Contacto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:47:02.062Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
